@@ -6,7 +6,7 @@
 
 Software
 - [Digital Signage](https://github.com/wptv-tools/Videoset-Ada/wiki/DigitalSignage)
-- ATEM Software Control
+- [ATEM Software Control](https://github.com/wptv-tools/Videoset-Ada/wiki/ATEM-Software-Control)
 - ATEM Macros
 - Companion (StremDeck)
 - Presonus Universal Control
