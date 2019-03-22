@@ -8,6 +8,6 @@ Dieses Set ist benannt nach [Ada Lovelace](https://de.wikipedia.org/wiki/Ada_Lov
 
 Ada besteht aus einem 10HE Rack in ein die Technik fest verbaut ist und einigen Kisten mit Zubehör wie Monitore, Mikrofone, Kameras, Kabel usw.
 
-* Das 10HE Rack
+* [Das 10HE Rack](https://github.com/wptv-tools/Videoset-Ada/wiki/10HE-Rack)
 * Monitore 
 * Kamera/Konverter Kiste
