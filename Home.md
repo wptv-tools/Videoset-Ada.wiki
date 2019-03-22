@@ -1,4 +1,4 @@
-## Dies ist die Dokumentation des neunen (NextGeneration) Videosets "Ada". 
+## Dies ist die Dokumentation des neuen Videosets "Ada". 
 
 So wie WordPress Versionen nach Jazz Musikerinnen und Musikern benannt werden, hab ich mich entschieden die neuen Videosets nicht mehr zu nummerieren, sondern nach Frauen zu benennen, die bedeutende Arbeit im Bereich der Technik geleistet haben. 
 
