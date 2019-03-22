@@ -13,3 +13,10 @@ Ada besteht aus einem 10HE Rack in ein die Technik fest verbaut ist und einigen 
 * [Das 10HE Rack](https://github.com/wptv-tools/Videoset-Ada/wiki/10HE-Rack)
 * Monitore 
 * Kamera/Konverter Kiste
+
+## Software
+
+* Digital Signage mit dem RaspberryPi
+* ATEM Macros
+* Companion ( Elgato Stream Deck Steuerung)
+
