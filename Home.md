@@ -17,6 +17,7 @@ Ada besteht aus einem 10HE Rack, in dem die Technik fest verbaut ist und einigen
 ## Software
 
 * Digital Signage mit dem RaspberryPi
+* ATEM Software Controll
 * ATEM Macros
 * Companion ( Elgato Stream Deck Steuerung)
-
+* Presonus Universal Controll
