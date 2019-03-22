@@ -27,3 +27,14 @@ darauf montiert:
 
 - BackmagicDesign [Hyperdeck](https://www.bpm-media.de/produkte/post-it/recorder/flash-memory-hdd-ssd/blackmagic-design-hyperdeck-studio-mini/) - Broadcast-Deck mit 6G-SDI Eingang zur Aufzeichnung und Wiedergabe von SD, HD und Ultra-HD Videomaterial
 
+
+Dem folgt dann der 2HE hohe [ATEM 2 M/E Production Studio 4K](https://www.blackmagicdesign.com/de/products/atem) Videomischer von BackMagicDesign 
+
+## Audio und Netzwerk
+
+![](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/netz.jpg)
+
+- [Presonus StudioLive Series III 16R](https://www.thomann.de/de/presonus_studiolive_series_iii_16r.htm) - 16-Kanal Digital-Rackmixer
+
+- [ZyXEL GS1900-24HP](https://www.amazon.de/gp/product/B00IZJ0WTC/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) - 24 Port Managed Switch mit POE (Gerät ist sehr(!) Laut, daher Lüfter getauscht.
+
