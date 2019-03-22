@@ -33,3 +33,11 @@ hdmi_group=1   # 1080p29,97 auf dem HDMI Ausgang
 hdmi_mode=34   # erzwingen
 
 ```
+
+Nach dem Neustart nutzt das System nun den gesamten Bildschirm und durch das erzwingen des Videomodus wird das Signal nun auch vom Videomischer erkannt, ohne einen zusätzlichen Signalkonverter dazwischen zu schalten.
+
+Mit einem Browser kann nun die Bedienoberfläche unter der der Adresse http://192.168.101.20 aufgerufen werden.
+
+![](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/screenly-screenshot.png)
+
+Zu jedem Screen kann angegeben werden innerhalb welches Zeitraums er ausgegeben wird. So ist es auch möglich Uhrzeitabhängige Folien zu verwenden, z.b.  mit Hinweisen auf die nächste Session, das Mittagessen usw.
