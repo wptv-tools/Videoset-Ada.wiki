@@ -24,7 +24,7 @@ gateway 192.168.101.1
     
 ```
 
-* In der Datei `/boot/config.txt` folgende Einträge aktivieren bzw ändern
+* In der Datei `/boot/config.txt` folgende Einträge aktivieren bzw ändern. Details können unter [https://www.raspberrypi.org/documentation/configuration/config-txt/video.md](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md) nachgelesen werden.
 
 ```
 disable_overscan=1 # ist normalerweise deaktiviert
