@@ -29,10 +29,11 @@ gateway 192.168.101.1
 ```
 disable_overscan=1 # ist normalerweise deaktiviert
 
-hdmi_group=1   # 1080p29,97 auf dem HDMI Ausgang
-hdmi_mode=34   # erzwingen
+hdmi_group=1   # 1080p50 auf dem HDMI Ausgang
+hdmi_mode=31   # erzwingen
 
 ```
+
 
 Nach dem Neustart nutzt das System nun den gesamten Bildschirm und durch das erzwingen des Videomodus wird das Signal nun auch vom Videomischer erkannt, ohne einen zusätzlichen Signalkonverter dazwischen zu schalten.
 
