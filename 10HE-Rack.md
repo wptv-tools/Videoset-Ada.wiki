@@ -43,3 +43,13 @@ Dem folgt dann der 2HE hohe [ATEM 2 M/E Production Studio 4K](https://www.blackm
 
 # Rückseite
 ![](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/rack-hinten.jpg)
+
+Die Antennen der Funkempfänger sind nach hinten versetzt mit dem [Antennenumsetzer](https://www.thomann.de/de/thomann_antennenumsetzter.htm) (2x)
+
+Kabel die nach aussen gehen sind
+* Stromzuführung [unten](https://www.amazon.de/gp/product/B000PEP5P6/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1) und zur weiteren Verteilung unten angeschlossen, die [obere](https://www.amazon.de/gp/product/B00293EFA2/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) Leiste
+* 2 x HDMI Multiview Ausgänge
+* USB Konfigurationkabel des Mischpults
+* USB Abschluss des Webpresenters
+
+Der Beamer vor Ort, die Kameras und der Rechner des Vortragenden werden per SDI an das [SDI Patchfeld](https://www.amazon.de/gp/product/B00PHRORI2/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) angeschlossen. Lediglich um den Ton an eine vor Ort vorhandene PA anzuschliessen muss derzeit noch ein Kabel direkt im inneren angeschlossen werden.
