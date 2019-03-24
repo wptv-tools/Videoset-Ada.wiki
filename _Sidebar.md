@@ -1,6 +1,6 @@
 [Startseite](https://github.com/wptv-tools/Videoset-Ada/wiki)
 
-Übersicht
+Hardware
 - [Rack](https://github.com/wptv-tools/Videoset-Ada/wiki/10HE-Rack)
 - [Monitore](https://github.com/wptv-tools/Videoset-Ada/wiki/Monitore)
 
