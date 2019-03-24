@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/rack-vorne.jpg)
+
 Das Rack ist ein [Gator GRR-10L](https://www.thomann.de/de/gator_grr10l.htm). Es ist 10HE hoch. 
 
 ![Gator 10HE Rack](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/gator-rack.jpg)
@@ -38,3 +40,6 @@ Dem folgt dann der 2HE hohe [ATEM 2 M/E Production Studio 4K](https://www.blackm
 
 - [ZyXEL GS1900-24HP](https://www.amazon.de/gp/product/B00IZJ0WTC/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) - 24 Port Managed Switch mit POE (Gerät ist sehr(!) Laut, daher Lüfter getauscht.
 
+
+# Rückseite
+![](https://raw.githubusercontent.com/wptv-tools/Videoset-Ada/master/Wiki%20Assets/rack-hinten.jpg)
