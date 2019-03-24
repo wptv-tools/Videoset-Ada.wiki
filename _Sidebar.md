@@ -2,7 +2,7 @@
 
 Übersicht
 - [Rack](https://github.com/wptv-tools/Videoset-Ada/wiki/10HE-Rack)
-- Monitor
+- [Monitore](https://github.com/wptv-tools/Videoset-Ada/wiki/Monitore)
 
 Software
 - [Digital Signage](https://github.com/wptv-tools/Videoset-Ada/wiki/DigitalSignage)
