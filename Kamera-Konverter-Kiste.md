@@ -1,1 +1,10 @@
-aa
+## Kameras
+
+* 2 x [Canon LEGRIA HF R806 Camcorder](https://www.amazon.de/gp/product/B01N9RLYZL/ref=oh_aui_search_asin_title?ie=UTF8&psc=1) Liefert Livesignal in 1080p50 per HDMI raus und ist auch kompatibel zum Elgato Camlink. Kann darüber auch mit den alten Videosets verwendet werden. 
+* 2 x [Elgato Camlink](https://www.amazon.de/Elgato-Cam-Link-Camcorder-Capture-Gerät/dp/B073XPFSDJ/ref=sr_1_3?__mk_de_DE=ÅMÅŽÕÑ&keywords=elgato+camlink&qid=1553445852&s=ce-de&sr=1-3) um die Kameras per USB auch an den alten Sets betreiben zu können. 
+
+
+## Konverter
+* 3 x Blackmagic HDMI <-> SDI Konverter. Kovertieren nur, machen keine Formatwandlung. Hierüber werden die Kameras von HDML auf SDI konvertiert. Die Kameras liefern 1080p50, so das derzeit keine Formatwandlung nötig ist.
+
+* 1 x [Backmagic UpDownCrossHD Konverter](https://www.blackmagicdesign.com/de/products/miniconverters/techspecs/W-CONM-28) inkl Formatwandlung, hierüber wird der Speaker Laptop angeschlossen.   Für "spezielle" Beamer möchte ich noch einen zweiten, so das wir das Signal für den Beamer auch ggf noch wandeln können.
