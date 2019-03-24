@@ -12,7 +12,7 @@ Ada besteht aus einem 10HE Rack, in dem die Technik fest verbaut ist und einigen
 
 * [Das 10HE Rack](https://github.com/wptv-tools/Videoset-Ada/wiki/10HE-Rack)
 * [Monitore](https://github.com/wptv-tools/Videoset-Ada/wiki/Monitore) 
-* Kamera/Konverter Kiste
+* [Kamera/Konverter Kiste](https://github.com/wptv-tools/Videoset-Ada/wiki/Kamera-Konverter-Kiste)
 
 ## Software
 
