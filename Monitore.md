@@ -8,4 +8,4 @@ In der Kiste "Ada - Monitore" sind enthalten.
 * 2 x ["Laptop Ständer"](https://www.amazon.de/gp/product/B079QYRJ51/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) um die Monitore höher zu stellen, so das die Bedienlaptops davor genutzt werden können.
 * 1 x Mehrfach Steckdose
 
-Langfristig hätte ich gerne noch einen dritten oder sogar vierten Monitor, das wir bei einer größeren Bühne, wie z.B. der große Saal in Soltau wie dem Speaker Monitore zu Füssen aufstellen können, damit er sieht was hinter ihm der Beamer anzeigt ohne das er zu seinen Rechnern sehen muss.
+Langfristig hätte ich gerne noch einen dritten oder sogar vierten Monitor, das wir bei einer größeren Bühne, wie z.B. der große Saal in Soltau, wir dem Speaker Monitore zu Füssen aufstellen können, damit er sieht was hinter ihm der Beamer anzeigt ohne das er zu seinen Rechnern sehen muss.
