@@ -11,7 +11,8 @@
 * 1 x [Backmagic UpDownCrossHD Konverter](https://www.blackmagicdesign.com/de/products/miniconverters/techspecs/W-CONM-28) inkl Formatwandlung, hierüber wird der Speaker Laptop angeschlossen.   Für "spezielle" Beamer möchte ich noch einen zweiten, so das wir das Signal für den Beamer auch ggf noch wandeln können.
 
 ## Kabel
-* 4 x [5m 3G-SDI](https://www.bpm-media.de/produkte/kabel/videokabel/bnc-kabel/bpm-videokabel-3g/hd-sdi-bnc-stecker/bnc-stecker-5-m/)
+* 4 x [5m 3G-SDI](https://www.bpm-media.de/produkte/kabel/videokabel/bnc-kabel/bpm-videokabel-3g/hd-sdi-bnc-stecker/bnc-stecker-5-m/) Beschriftung: Kabel 01-01 bis 01-04
 
 * 1 x [30m 6G-SDI](https://www.amazon.de/gp/product/B079L5VGYR/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) auf [Kabeltrommel](https://www.amazon.de/gp/product/B003A6C4H8/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+Beschriftung: Kabel 02-01 
 ![](https://github.com/wptv-tools/Videoset-Ada/blob/master/Wiki%20Assets/sdi-6g-kabelrommel.jpg?raw=true)
