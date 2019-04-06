@@ -39,6 +39,7 @@ Dem folgt dann der 2HE hohe [ATEM 2 M/E Production Studio 4K](https://www.blackm
 - [Presonus StudioLive Series III 16R](https://www.thomann.de/de/presonus_studiolive_series_iii_16r.htm) - 16-Kanal Digital-Rackmixer
 
 - [ZyXEL GS1900-24HP](https://www.amazon.de/gp/product/B00IZJ0WTC/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) - 24 Port Managed Switch mit POE (Gerät ist sehr(!) Laut, daher Lüfter getauscht.
+2 x [Noctua NF-A4x10 FLX 40x40x10mm 3700-4500 U/min 13-18 dB(A)](https://www.mindfactory.de/product_info.php/Noctua-NF-A4x10-FLX-40x40x10mm-3700-4500-U-min-13-18-dB-A--braun-beige_817347.html) und 1 x [Noiseblocker BlackSilentFan XM1 40x40x10mm 2800 U/min 11 dB(A)](https://www.mindfactory.de/product_info.php/Noiseblocker-BlackSilentFan-XM1-40x40x10mm-2800-U-min-11-dB-A--schwarz-t_609516.html) 
 
 
 # Rückseite
