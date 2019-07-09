@@ -5,7 +5,7 @@ Hardware
 - [Monitore](https://github.com/wptv-tools/Videoset-Ada/wiki/Monitore)
 - [Kamera/Konverter Kiste](https://github.com/wptv-tools/Videoset-Ada/wiki/Kamera-Konverter-Kiste)
 - [Netzwerk](https://github.com/wptv-tools/Videoset-Ada/wiki/Netzwerk)
-
+- [Audio](https://github.com/wptv-tools/Videoset-Ada/wiki/Audio)
 
 Software
 - [Digital Signage](https://github.com/wptv-tools/Videoset-Ada/wiki/DigitalSignage)
