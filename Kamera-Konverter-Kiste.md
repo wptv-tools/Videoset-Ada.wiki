@@ -6,7 +6,7 @@
 * 3 x [Stativ](https://www.amazon.de/gp/product/B019WTM7IC/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)
 
 ## Konverter
-* 3 x [Blackmagic HDMI <-> SDI Konverter](https://www.blackmagicdesign.com/de/products/microconverters/techspecs/W-CONU-07). Kovertieren nur, machen keine Formatwandlung. Hierüber werden die Kameras von HDML auf SDI konvertiert. Die Kameras liefern 1080p50, so das derzeit keine Formatwandlung nötig ist.
+* 5 x [Blackmagic HDMI <-> SDI Konverter](https://www.blackmagicdesign.com/de/products/microconverters/techspecs/W-CONU-07). Kovertieren nur, machen keine Formatwandlung. Hierüber werden die Kameras von HDML auf SDI konvertiert. Die Kameras liefern 1080p50, so das derzeit keine Formatwandlung nötig ist.
 
 * 1 x [Backmagic UpDownCrossHD Konverter](https://www.blackmagicdesign.com/de/products/miniconverters/techspecs/W-CONM-28) inkl Formatwandlung, hierüber wird der Speaker Laptop angeschlossen.   Für "spezielle" Beamer möchte ich noch einen zweiten, so das wir das Signal für den Beamer auch ggf noch wandeln können.
 
